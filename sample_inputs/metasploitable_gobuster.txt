@@ -1,0 +1,13 @@
+/.htpasswd           [33m (Status: 403)[0m [Size: 290]
+/.htaccess           [33m (Status: 403)[0m [Size: 290]
+/.hta                [33m (Status: 403)[0m [Size: 285]
+/cgi-bin/            [33m (Status: 403)[0m [Size: 289]
+/dav                 [36m (Status: 301)[0m [Size: 307][34m [--> http://10.0.2.3/dav/][0m
+/index.php           [32m (Status: 200)[0m [Size: 891]
+/index               [32m (Status: 200)[0m [Size: 891]
+/phpMyAdmin          [36m (Status: 301)[0m [Size: 314][34m [--> http://10.0.2.3/phpMyAdmin/][0m
+/phpinfo.php         [32m (Status: 200)[0m [Size: 47933]
+/phpinfo             [32m (Status: 200)[0m [Size: 47921]
+/server-status       [33m (Status: 403)[0m [Size: 294]
+/test                [36m (Status: 301)[0m [Size: 308][34m [--> http://10.0.2.3/test/][0m
+/twiki               [36m (Status: 301)[0m [Size: 309][34m [--> http://10.0.2.3/twiki/][0m
