@@ -1,0 +1,1124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetasploitV5>
+<generated time="2026-12-07 14:21:21 UTC" user="kali" project="default" product="framework"/>
+<hosts>
+  <host>
+    <id>1</id>
+    <created-at>2026-12-07 14:21:16 UTC</created-at>
+    <address>10.0.2.3</address>
+    <mac>08:00:27:f2:fe:20</mac>
+    <comm></comm>
+    <name/>
+    <state>alive</state>
+    <os-name>Linux</os-name>
+    <os-flavor/>
+    <os-sp/>
+    <os-lang/>
+    <arch/>
+    <workspace-id>1</workspace-id>
+    <updated-at>2026-12-07 14:21:18 UTC</updated-at>
+    <purpose>server</purpose>
+    <info/>
+    <comments/>
+    <scope/>
+    <virtual-host/>
+    <note-count>27</note-count>
+    <vuln-count>0</vuln-count>
+    <service-count>23</service-count>
+    <host-detail-count>0</host-detail-count>
+    <exploit-attempt-count>1</exploit-attempt-count>
+    <cred-count>0</cred-count>
+    <detected-arch/>
+    <os-family>Linux</os-family>
+    <host_details>
+    </host_details>
+    <exploit_attempts>
+        <exploit_attempt>
+            <id>1</id>
+            <host-id>1</host-id>
+            <service-id/>
+            <vuln-id/>
+            <attempted-at>2026-12-07 14:21:21 UTC</attempted-at>
+            <exploited/>
+            <fail-reason>none</fail-reason>
+            <username>kali</username>
+            <module>auxiliary/scanner/ftp/anonymous</module>
+            <session-id/>
+            <loot-id/>
+            <port>21</port>
+            <proto>tcp</proto>
+            <fail-detail/>
+        </exploit_attempt>
+    </exploit_attempts>
+    <services>
+      <service>
+      <id>1</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>21</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>ftp</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>vsftpd 2.3.4</info>
+      </service>
+      <service>
+      <id>2</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>22</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>ssh</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>OpenSSH 4.7p1 Debian 8ubuntu1 protocol 2.0</info>
+      </service>
+      <service>
+      <id>3</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>23</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>telnet</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Linux telnetd</info>
+      </service>
+      <service>
+      <id>4</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>25</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>smtp</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Postfix smtpd</info>
+      </service>
+      <service>
+      <id>5</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>53</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>domain</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>ISC BIND 9.4.2</info>
+      </service>
+      <service>
+      <id>6</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>80</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>http</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Apache httpd 2.2.8 (Ubuntu) DAV/2</info>
+      </service>
+      <service>
+      <id>7</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>111</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>rpcbind</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>2 RPC #100000</info>
+      </service>
+      <service>
+      <id>8</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>139</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>netbios-ssn</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Samba smbd 3.X - 4.X workgroup: WORKGROUP</info>
+      </service>
+      <service>
+      <id>9</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>445</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>smb</name>
+      <updated-at>2026-12-07 14:21:20 UTC</updated-at>
+      <info>.</info>
+      </service>
+      <service>
+      <id>10</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>512</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>exec</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>netkit-rsh rexecd</info>
+      </service>
+      <service>
+      <id>11</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>513</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>login</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info></info>
+      </service>
+      <service>
+      <id>12</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>514</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>tcpwrapped</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info></info>
+      </service>
+      <service>
+      <id>13</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>1099</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>java-rmi</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>GNU Classpath grmiregistry</info>
+      </service>
+      <service>
+      <id>14</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>1524</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>bindshell</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Metasploitable root shell</info>
+      </service>
+      <service>
+      <id>15</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>2049</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>nfs</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>2-4 RPC #100003</info>
+      </service>
+      <service>
+      <id>16</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>2121</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>ftp</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>ProFTPD 1.3.1</info>
+      </service>
+      <service>
+      <id>17</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>3306</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>mysql</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>MySQL 5.0.51a-3ubuntu5</info>
+      </service>
+      <service>
+      <id>18</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>5432</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>postgresql</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>PostgreSQL DB 8.3.0 - 8.3.7</info>
+      </service>
+      <service>
+      <id>19</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>5900</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>vnc</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>VNC protocol 3.3</info>
+      </service>
+      <service>
+      <id>20</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>6000</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>x11</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>access denied</info>
+      </service>
+      <service>
+      <id>21</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>6667</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>irc</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>UnrealIRCd</info>
+      </service>
+      <service>
+      <id>22</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>8009</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>ajp13</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Apache Jserv Protocol v1.3</info>
+      </service>
+      <service>
+      <id>23</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>8180</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>http</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Apache Tomcat/Coyote JSP engine 1.1</info>
+      </service>
+    </services>
+    <notes>
+      <note>
+      <id>1</id>
+      <created-at>2026-12-07 14:21:16 UTC</created-at>
+      <ntype>nmap.nse.nbstat.host</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id/>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:16 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IlxOZXRCSU9TIG5hbWU6IE1FVEFTUExPSVRBQkxFLCBOZXRCSU9TIHVzZXI6IDx1bmtub3duPiwgTmV0QklPUyBNQUM6IDx1bmtub3duPiAodW5rbm93bik=</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>2</id>
+      <created-at>2026-12-07 14:21:16 UTC</created-at>
+      <ntype>nmap.nse.clock-skew.host</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id/>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:16 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IjhtZWFuOiAxaDEwbTU0cywgZGV2aWF0aW9uOiAyaDMwbTA0cywgbWVkaWFuOiAtNG0xMHM=</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>3</id>
+      <created-at>2026-12-07 14:21:16 UTC</created-at>
+      <ntype>nmap.nse.smb-security-mode.host</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id/>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:16 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgGICiAgYWNjb3VudF91c2VkOiBndWVzdAogIGF1dGhlbnRpY2F0aW9uX2xldmVsOiB1c2VyCiAgY2hhbGxlbmdlX3Jlc3BvbnNlOiBzdXBwb3J0ZWQKICBtZXNzYWdlX3NpZ25pbmc6IGRpc2FibGVkIChkYW5nZXJvdXMsIGJ1dCBkZWZhdWx0KQ==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>4</id>
+      <created-at>2026-12-07 14:21:16 UTC</created-at>
+      <ntype>nmap.nse.smb2-time.host</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id/>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:16 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IidQcm90b2NvbCBuZWdvdGlhdGlvbiBmYWlsZWQgKFNNQjIp</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>5</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.smb-os-discovery.host</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id/>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgHDCiAgT1M6IFVuaXggKFNhbWJhIDMuMC4yMC1EZWJpYW4pCiAgQ29tcHV0ZXIgbmFtZTogbWV0YXNwbG9pdGFibGUKICBOZXRCSU9TIGNvbXB1dGVyIG5hbWU6IAogIERvbWFpbiBuYW1lOiBsb2NhbGRvbWFpbgogIEZRRE46IG1ldGFzcGxvaXRhYmxlLmxvY2FsZG9tYWluCiAgU3lzdGVtIHRpbWU6IDIwMjYtMTItMDFUMDk6MjY6MzQtMDU6MDAK</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>6</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>host.imported</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id/>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7CDoNZmlsZW5hbWUiTi9ob21lL2thbGkvcHJvamVjdHMvdmFwdC1jb3JyZWxhdG9yL3NhbXBsZV9pbnB1dHMvbWV0YXNwbG9pdGFibGVfbm1hcC54bWw6CXR5cGVJIg1ObWFwIFhNTAY6BkVUOgl0aW1lSXU6CVRpbWUN7qwfwFSGEFUJOg1uYW5vX251bWkCagM6DW5hbm9fZGVuaQY6DXN1Ym1pY3JvIgeHQDoJem9uZUkiCFVUQwY7B0Y=</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>7</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.ftp-anon.tcp.21</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>1</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0Ii9Bbm9ueW1vdXMgRlRQIGxvZ2luIGFsbG93ZWQgKEZUUCBjb2RlIDIzMCk=</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>8</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.ftp-syst.tcp.21</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>1</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgIsAQogIFNUQVQ6IApGVFAgc2VydmVyIHN0YXR1czoKICAgICBDb25uZWN0ZWQgdG8gMTAuMC4yLjE1CiAgICAgTG9nZ2VkIGluIGFzIGZ0cAogICAgIFRZUEU6IEFTQ0lJCiAgICAgTm8gc2Vzc2lvbiBiYW5kd2lkdGggbGltaXQKICAgICBTZXNzaW9uIHRpbWVvdXQgaW4gc2Vjb25kcyBpcyAzMDAKICAgICBDb250cm9sIGNvbm5lY3Rpb24gaXMgcGxhaW4gdGV4dAogICAgIERhdGEgY29ubmVjdGlvbnMgd2lsbCBiZSBwbGFpbiB0ZXh0CiAgICAgdnNGVFBkIDIuMy40IC0gc2VjdXJlLCBmYXN0LCBzdGFibGUKRW5kIG9mIHN0YXR1cw==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>9</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.ssh-hostkey.tcp.22</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>2</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0In8KICAxMDI0IDYwOjBmOmNmOmUxOmMwOjVmOjZhOjc0OmQ2OjkwOjI0OmZhOmM0OmQ1OjZjOmNkIChEU0EpCiAgMjA0OCA1Njo1NjoyNDowZjoyMToxZDpkZTphNzoyYjphZTo2MTpiMToyNDozZDplODpmMyAoUlNBKQ==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>10</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.sslv2.tcp.25</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>4</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgHgCiAgU1NMdjIgc3VwcG9ydGVkCiAgY2lwaGVyczogCiAgICBTU0wyX1JDNF8xMjhfV0lUSF9NRDUKICAgIFNTTDJfUkM0XzEyOF9FWFBPUlQ0MF9XSVRIX01ENQogICAgU1NMMl9ERVNfNjRfQ0JDX1dJVEhfTUQ1CiAgICBTU0wyX0RFU18xOTJfRURFM19DQkNfV0lUSF9NRDUKICAgIFNTTDJfUkMyXzEyOF9DQkNfV0lUSF9NRDUKICAgIFNTTDJfUkMyXzEyOF9DQkNfRVhQT1JUNDBfV0lUSF9NRDU=</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>11</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.smtp-commands.tcp.25</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>4</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0InRtZXRhc3Bsb2l0YWJsZS5sb2NhbGRvbWFpbiwgUElQRUxJTklORywgU0laRSAxMDI0MDAwMCwgVlJGWSwgRVRSTiwgU1RBUlRUTFMsIEVOSEFOQ0VEU1RBVFVTQ09ERVMsIDhCSVRNSU1FLCBEU04=</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>12</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.ssl-date.tcp.25</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>4</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IjkyMDI2LTEyLTAxVDE0OjI2OjM2KzAwOjAwOyAtNG0xMXMgZnJvbSBzY2FubmVyIHRpbWUu</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>13</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.ssl-cert.tcp.25</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>4</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgHWU3ViamVjdDogY29tbW9uTmFtZT11YnVudHU4MDQtYmFzZS5sb2NhbGRvbWFpbi9vcmdhbml6YXRpb25OYW1lPU9DT1NBL3N0YXRlT3JQcm92aW5jZU5hbWU9VGhlcmUgaXMgbm8gc3VjaCB0aGluZyBvdXRzaWRlIFVTL2NvdW50cnlOYW1lPVhYCk5vdCB2YWxpZCBiZWZvcmU6IDIwMTAtMDMtMTdUMTQ6MDc6NDUKTm90IHZhbGlkIGFmdGVyOiAgMjAxMC0wNC0xNlQxNDowNzo0NQ==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>14</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.dns-nsid.tcp.53</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>5</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IhsKICBiaW5kLnZlcnNpb246IDkuNC4y</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>15</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.http-title.tcp.80</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>6</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IhxNZXRhc3Bsb2l0YWJsZTIgLSBMaW51eA==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>16</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.http-server-header.tcp.80</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>6</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IiBBcGFjaGUvMi4yLjggKFVidW50dSkgREFWLzI=</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>17</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.rpcinfo.tcp.111</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>7</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgK6AQogIHByb2dyYW0gdmVyc2lvbiAgICBwb3J0L3Byb3RvICBzZXJ2aWNlCiAgMTAwMDAwICAyICAgICAgICAgICAgMTExL3RjcCAgIHJwY2JpbmQKICAxMDAwMDAgIDIgICAgICAgICAgICAxMTEvdWRwICAgcnBjYmluZAogIDEwMDAwMyAgMiwzLDQgICAgICAgMjA0OS90Y3AgICBuZnMKICAxMDAwMDMgIDIsMyw0ICAgICAgIDIwNDkvdWRwICAgbmZzCiAgMTAwMDA1ICAxLDIsMyAgICAgIDQxOTEzL3VkcCAgIG1vdW50ZAogIDEwMDAwNSAgMSwyLDMgICAgICA1ODYyMS90Y3AgICBtb3VudGQKICAxMDAwMjEgIDEsMyw0ICAgICAgMzkwNDUvdWRwICAgbmxvY2ttZ3IKICAxMDAwMjEgIDEsMyw0ICAgICAgNTY3MjAvdGNwICAgbmxvY2ttZ3IKICAxMDAwMjQgIDEgICAgICAgICAgNDIzOTQvdWRwICAgc3RhdHVzCiAgMTAwMDI0ICAxICAgICAgICAgIDUyNjI0L3RjcCAgIHN0YXR1cwo=</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>18</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.mysql-info.tcp.3306</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>17</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgIrAQogIFByb3RvY29sOiAxMAogIFZlcnNpb246IDUuMC41MWEtM3VidW50dTUKICBUaHJlYWQgSUQ6IDkKICBDYXBhYmlsaXRpZXMgZmxhZ3M6IDQzNTY0CiAgU29tZSBDYXBhYmlsaXRpZXM6IFN1cHBvcnRzVHJhbnNhY3Rpb25zLCBTdXBwb3J0NDFBdXRoLCBMb25nQ29sdW1uRmxhZywgU3BlYWtzNDFQcm90b2NvbE5ldywgQ29ubmVjdFdpdGhEYXRhYmFzZSwgU3dpdGNoVG9TU0xBZnRlckhhbmRzaGFrZSwgU3VwcG9ydHNDb21wcmVzc2lvbgogIFN0YXR1czogQXV0b2NvbW1pdAogIFNhbHQ6IE82YGFIJHhVfDMpb3R7LnBqRFRa</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>19</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.ssl-date.tcp.5432</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>18</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IjkyMDI2LTEyLTAxVDE0OjI2OjM2KzAwOjAwOyAtNG0xMHMgZnJvbSBzY2FubmVyIHRpbWUu</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>20</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.ssl-cert.tcp.5432</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>18</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgHWU3ViamVjdDogY29tbW9uTmFtZT11YnVudHU4MDQtYmFzZS5sb2NhbGRvbWFpbi9vcmdhbml6YXRpb25OYW1lPU9DT1NBL3N0YXRlT3JQcm92aW5jZU5hbWU9VGhlcmUgaXMgbm8gc3VjaCB0aGluZyBvdXRzaWRlIFVTL2NvdW50cnlOYW1lPVhYCk5vdCB2YWxpZCBiZWZvcmU6IDIwMTAtMDMtMTdUMTQ6MDc6NDUKTm90IHZhbGlkIGFmdGVyOiAgMjAxMC0wNC0xNlQxNDowNzo0NQ==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>21</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.vnc-info.tcp.5900</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>19</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IksKICBQcm90b2NvbCB2ZXJzaW9uOiAzLjMKICBTZWN1cml0eSB0eXBlczogCiAgICBWTkMgQXV0aGVudGljYXRpb24gKDIp</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>22</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.irc-info.tcp.6667</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>21</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IgIfAQogIHVzZXJzOiAxCiAgc2VydmVyczogMQogIGx1c2VyczogMQogIGxzZXJ2ZXJzOiAwCiAgc2VydmVyOiBpcmMuTWV0YXNwbG9pdGFibGUuTEFOCiAgdmVyc2lvbjogVW5yZWFsMy4yLjguMS4gaXJjLk1ldGFzcGxvaXRhYmxlLkxBTiAKICB1cHRpbWU6IDAgZGF5cywgMDowMjo0NgogIHNvdXJjZSBpZGVudDogbm1hcAogIHNvdXJjZSBob3N0OiBDMjlDQkMwNC5FQjcyRDNCRS43QjU1OUE1NC5JUAogIGVycm9yOiBDbG9zaW5nIExpbms6IGRmaGl0YWhqY1sxMC4wLjIuMTVdIChRdWl0OiBkZmhpdGFoamMp</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>23</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.ajp-methods.tcp.8009</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>22</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IjpGYWlsZWQgdG8gZ2V0IGEgdmFsaWQgcmVzcG9uc2UgZm9yIHRoZSBPUFRJT04gcmVxdWVzdA==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>24</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.http-title.tcp.8180</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>23</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IhZBcGFjaGUgVG9tY2F0LzUuNQ==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>25</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.http-server-header.tcp.8180</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>23</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IhZBcGFjaGUtQ295b3RlLzEuMQ==</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>26</id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <ntype>nmap.nse.http-favicon.tcp.8180</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>23</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7BiILb3V0cHV0IhJBcGFjaGUgVG9tY2F0</data>
+      <vuln-id/>
+      </note>
+      <note>
+      <id>27</id>
+      <created-at>2026-12-07 14:21:20 UTC</created-at>
+      <ntype>smb.fingerprint</ntype>
+      <workspace-id>1</workspace-id>
+      <service-id>9</service-id>
+      <host-id>1</host-id>
+      <updated-at>2026-12-07 14:21:20 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <data>BAh7CDoObmF0aXZlX29zIglVbml4Og5uYXRpdmVfbG0iGFNhbWJhIDMuMC4yMC1EZWJpYW46DlNNQkRvbWFpbiIOV09SS0dST1VQ</data>
+      <vuln-id/>
+      </note>
+    </notes>
+    <vulns>
+    </vulns>
+  </host>
+</hosts>
+<events>
+  <event>
+      <id>1</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:16 UTC</created-at>
+      <name>ui_start</name>
+      <updated-at>2026-12-07 14:21:16 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoNcmV2aXNpb24iDyRSZXZpc2lvbiQ=</info>
+  </event>
+
+  <event>
+      <id>2</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:16 UTC</created-at>
+      <name>ui_command</name>
+      <updated-at>2026-12-07 14:21:16 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoMY29tbWFuZEkiNGRiX2ltcG9ydCBzYW1wbGVfaW5wdXRzL21ldGFzcGxvaXRhYmxlX25tYXAueG1sBjoGRVQ=</info>
+  </event>
+
+  <event>
+      <id>3</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:18 UTC</created-at>
+      <name>ui_command</name>
+      <updated-at>2026-12-07 14:21:18 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoMY29tbWFuZEkiKnVzZSBhdXhpbGlhcnkvc2Nhbm5lci9zbWIvc21iX3ZlcnNpb24GOgZFVA==</info>
+  </event>
+
+  <event>
+      <id>4</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:19 UTC</created-at>
+      <name>ui_command</name>
+      <updated-at>2026-12-07 14:21:19 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoMY29tbWFuZEkiGHNldCBSSE9TVFMgMTAuMC4yLjMGOgZFVA==</info>
+  </event>
+
+  <event>
+      <id>5</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:19 UTC</created-at>
+      <name>ui_command</name>
+      <updated-at>2026-12-07 14:21:19 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoMY29tbWFuZEkiCHJ1bgY6BkVU</info>
+  </event>
+
+  <event>
+      <id>6</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:19 UTC</created-at>
+      <name>module_run</name>
+      <updated-at>2026-12-07 14:21:19 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username>kali</username>
+      <info>BAh7CDoQbW9kdWxlX25hbWUiJmF1eGlsaWFyeS9zY2FubmVyL3NtYi9zbWJfdmVyc2lvbjoQbW9kdWxlX3V1aWRJIg0zbXhpbzh6bgY6BkVUOg5kYXRhc3RvcmV7PCILUkhPU1RTIg0xMC4wLjIuMyIMVkVSQk9TRUYiCFNTTEYiD1NTTFZlcnNpb24iCUF1dG8iElNTTFZlcmlmeU1vZGUiCVBFRVIiE0Nvbm5lY3RUaW1lb3V0aQ8iF1RDUDo6bWF4X3NlbmRfc2l6ZWkAIhRUQ1A6OnNlbmRfZGVsYXlpACIaRENFUlBDOjptYXhfZnJhZ19zaXplaQIAECIcRENFUlBDOjpmYWtlX2JpbmRfbXVsdGlUIiREQ0VSUEM6OmZha2VfYmluZF9tdWx0aV9wcmVwZW5kaQAiI0RDRVJQQzo6ZmFrZV9iaW5kX211bHRpX2FwcGVuZGkAIhdEQ0VSUEM6OnNtYl9waXBlaW8iB3J3IhhEQ0VSUEM6OlJlYWRUaW1lb3V0aQ8iFE5UTE06OlVzZU5UTE12MlQiG05UTE06OlVzZU5UTE0yX3Nlc3Npb25UIhFOVExNOjpTZW5kTE1UIhNOVExNOjpVc2VMTUtleUYiE05UTE06OlNlbmROVExNVCISTlRMTTo6U2VuZFNQTlQiFlNNQjo6cGlwZV9ldmFzaW9uRiIdU01COjpwaXBlX3dyaXRlX21pbl9zaXplaQYiHVNNQjo6cGlwZV93cml0ZV9tYXhfc2l6ZWkCAAQiHFNNQjo6cGlwZV9yZWFkX21pbl9zaXplaQYiHFNNQjo6cGlwZV9yZWFkX21heF9zaXplaQIABCIYU01COjpwYWRfZGF0YV9sZXZlbGkAIhhTTUI6OnBhZF9maWxlX2xldmVsaQAiIlNNQjo6b2JzY3VyZV90cmFuc19waXBlX2xldmVsaQAiDlNNQkRpcmVjdFQiDFNNQlVzZXIiACIMU01CUGFzcyIAIg5TTUJEb21haW4iBi4iDFNNQk5hbWUiDypTTUJTRVJWRVIiGVNNQjo6VmVyaWZ5U2lnbmF0dXJlRiITU01COjpDaHVua1NpemVpAvQBIhNTTUI6Ok5hdGl2ZV9PUyIWV2luZG93cyAyMDAwIDIxOTUiE1NNQjo6TmF0aXZlX0xNIhVXaW5kb3dzIDIwMDAgNS4wIhdTTUI6OkFsd2F5c0VuY3J5cHRUIgxUSFJFQURTaQYiEVNob3dQcm9ncmVzc1QiGFNob3dQcm9ncmVzc1BlcmNlbnRpD0kiEUtyYkNhY2hlTW9kZQY7B1RJIg9yZWFkLXdyaXRlBjsHVCIOU01COjpBdXRoIglhdXRvIiNTTUI6OktyYk9mZmVyZWRFbmNyeXB0aW9uVHlwZXNJIjVBRVMyNTYsQUVTMTI4LFJDNC1ITUFDLERFUy1DQkMtTUQ1LERFUzMtQ0JDLVNIQTEGOwdGIg5XT1JLU1BBQ0UwSSIKUlBPUlQGOwdGMCIcU1NMU2VydmVyTmFtZUluZGljYXRpb24wIg5TU0xDaXBoZXIwIhJTU0xLZXlMb2dGaWxlMEkiDFByb3hpZXMGOwdGMEkiCkNQT1JUBjsHRjBJIgpDSE9TVAY7B0YwIhNTTUI6OlJob3N0bmFtZTAiGkRvbWFpbkNvbnRyb2xsZXJSaG9zdDAiFFNNQjo6S3JiNUNjbmFtZTA=</info>
+  </event>
+
+  <event>
+      <id>7</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:20 UTC</created-at>
+      <name>module_complete</name>
+      <updated-at>2026-12-07 14:21:20 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username>kali</username>
+      <info>BAh7BzoQbW9kdWxlX25hbWUiJmF1eGlsaWFyeS9zY2FubmVyL3NtYi9zbWJfdmVyc2lvbjoQbW9kdWxlX3V1aWRJIg0zbXhpbzh6bgY6BkVU</info>
+  </event>
+
+  <event>
+      <id>8</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:20 UTC</created-at>
+      <name>ui_command</name>
+      <updated-at>2026-12-07 14:21:20 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoMY29tbWFuZEkiKHVzZSBhdXhpbGlhcnkvc2Nhbm5lci9mdHAvYW5vbnltb3VzBjoGRVQ=</info>
+  </event>
+
+  <event>
+      <id>9</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:20 UTC</created-at>
+      <name>ui_command</name>
+      <updated-at>2026-12-07 14:21:20 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoMY29tbWFuZEkiGHNldCBSSE9TVFMgMTAuMC4yLjMGOgZFVA==</info>
+  </event>
+
+  <event>
+      <id>10</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:20 UTC</created-at>
+      <name>ui_command</name>
+      <updated-at>2026-12-07 14:21:20 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoMY29tbWFuZEkiCHJ1bgY6BkVU</info>
+  </event>
+
+  <event>
+      <id>11</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:20 UTC</created-at>
+      <name>module_run</name>
+      <updated-at>2026-12-07 14:21:20 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username>kali</username>
+      <info>BAh7CDoQbW9kdWxlX25hbWUiJGF1eGlsaWFyeS9zY2FubmVyL2Z0cC9hbm9ueW1vdXM6EG1vZHVsZV91dWlkSSINNjNsam52YWYGOgZFVDoOZGF0YXN0b3Jlex0iC1JIT1NUUyINMTAuMC4yLjMiDFZFUkJPU0VGSSIKUlBPUlQGOwdGaRoiCFNTTEYiD1NTTFZlcnNpb24iCUF1dG8iElNTTFZlcmlmeU1vZGUiCVBFRVIiE0Nvbm5lY3RUaW1lb3V0aQ8iF1RDUDo6bWF4X3NlbmRfc2l6ZWkAIhRUQ1A6OnNlbmRfZGVsYXlpACIMRlRQVVNFUiIOYW5vbnltb3VzIgxGVFBQQVNTIhhtb3ppbGxhQGV4YW1wbGUuY29tIg9GVFBUaW1lb3V0aRUiDUZUUERFQlVHRiIQUGFzc2l2ZU1vZGVGIgxUSFJFQURTaQYiEVNob3dQcm9ncmVzc1QiGFNob3dQcm9ncmVzc1BlcmNlbnRpDyIOV09SS1NQQUNFMCIcU1NMU2VydmVyTmFtZUluZGljYXRpb24wIg5TU0xDaXBoZXIwIhJTU0xLZXlMb2dGaWxlMEkiDFByb3hpZXMGOwdGMEkiCkNQT1JUBjsHRjBJIgpDSE9TVAY7B0Yw</info>
+  </event>
+
+  <event>
+      <id>12</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:21 UTC</created-at>
+      <name>module_complete</name>
+      <updated-at>2026-12-07 14:21:21 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username>kali</username>
+      <info>BAh7BzoQbW9kdWxlX25hbWUiJGF1eGlsaWFyeS9zY2FubmVyL2Z0cC9hbm9ueW1vdXM6EG1vZHVsZV91dWlkSSINNjNsam52YWYGOgZFVA==</info>
+  </event>
+
+  <event>
+      <id>13</id>
+      <workspace-id>1</workspace-id>
+      <host-id/>
+      <created-at>2026-12-07 14:21:21 UTC</created-at>
+      <name>ui_command</name>
+      <updated-at>2026-12-07 14:21:21 UTC</updated-at>
+      <critical/>
+      <seen/>
+      <username/>
+      <info>BAh7BjoMY29tbWFuZEkiOmRiX2V4cG9ydCAtZiB4bWwgc2FtcGxlX2lucHV0cy9tZXRhc3Bsb2l0YWJsZV9tc2YueG1sBjoGRVQ=</info>
+  </event>
+
+</events>
+<services>
+  <service>
+      <id>1</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>21</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>ftp</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>vsftpd 2.3.4</info>
+  </service>
+
+  <service>
+      <id>2</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>22</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>ssh</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>OpenSSH 4.7p1 Debian 8ubuntu1 protocol 2.0</info>
+  </service>
+
+  <service>
+      <id>3</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>23</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>telnet</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Linux telnetd</info>
+  </service>
+
+  <service>
+      <id>4</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>25</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>smtp</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Postfix smtpd</info>
+  </service>
+
+  <service>
+      <id>5</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>53</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>domain</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>ISC BIND 9.4.2</info>
+  </service>
+
+  <service>
+      <id>6</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>80</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>http</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Apache httpd 2.2.8 (Ubuntu) DAV/2</info>
+  </service>
+
+  <service>
+      <id>7</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>111</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>rpcbind</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>2 RPC #100000</info>
+  </service>
+
+  <service>
+      <id>8</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>139</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>netbios-ssn</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Samba smbd 3.X - 4.X workgroup: WORKGROUP</info>
+  </service>
+
+  <service>
+      <id>9</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>445</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>smb</name>
+      <updated-at>2026-12-07 14:21:20 UTC</updated-at>
+      <info>.</info>
+  </service>
+
+  <service>
+      <id>10</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>512</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>exec</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>netkit-rsh rexecd</info>
+  </service>
+
+  <service>
+      <id>11</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>513</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>login</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info></info>
+  </service>
+
+  <service>
+      <id>12</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>514</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>tcpwrapped</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info></info>
+  </service>
+
+  <service>
+      <id>13</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>1099</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>java-rmi</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>GNU Classpath grmiregistry</info>
+  </service>
+
+  <service>
+      <id>14</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>1524</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>bindshell</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Metasploitable root shell</info>
+  </service>
+
+  <service>
+      <id>15</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>2049</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>nfs</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>2-4 RPC #100003</info>
+  </service>
+
+  <service>
+      <id>16</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>2121</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>ftp</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>ProFTPD 1.3.1</info>
+  </service>
+
+  <service>
+      <id>17</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>3306</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>mysql</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>MySQL 5.0.51a-3ubuntu5</info>
+  </service>
+
+  <service>
+      <id>18</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>5432</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>postgresql</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>PostgreSQL DB 8.3.0 - 8.3.7</info>
+  </service>
+
+  <service>
+      <id>19</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>5900</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>vnc</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>VNC protocol 3.3</info>
+  </service>
+
+  <service>
+      <id>20</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>6000</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>x11</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>access denied</info>
+  </service>
+
+  <service>
+      <id>21</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>6667</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>irc</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>UnrealIRCd</info>
+  </service>
+
+  <service>
+      <id>22</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>8009</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>ajp13</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Apache Jserv Protocol v1.3</info>
+  </service>
+
+  <service>
+      <id>23</id>
+      <host-id>1</host-id>
+      <created-at>2026-12-07 14:21:17 UTC</created-at>
+      <port>8180</port>
+      <proto>tcp</proto>
+      <state>open</state>
+      <name>http</name>
+      <updated-at>2026-12-07 14:21:17 UTC</updated-at>
+      <info>Apache Tomcat/Coyote JSP engine 1.1</info>
+  </service>
+
+</services>
+<web_sites>
+</web_sites>
+<web_pages>
+</web_pages>
+<web_forms>
+</web_forms>
+<web_vulns>
+</web_vulns>
+<module_details>
+</module_details>
+</MetasploitV5>

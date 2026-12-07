@@ -14,6 +14,8 @@ class Finding:
     product: str = ""
     version: str = ""
     severity: str = "Info"  # Critical, High, Medium, Low, Info
+    cvss_score: float = 0.0
+    cvss_vector: str = "N/A"
     endpoints: List[str] = field(default_factory=list)
     remediation: str = ""
 
