@@ -1,7 +1,17 @@
 # VAPT Recon & Finding Correlator
 
-A Python-based vulnerability assessment telemetry parser and finding correlator that ingests outputs from reconnaissance and web scanning tools (Nmap XML, Gobuster, Nikto), normalizes findings into a unified schema, deduplicates overlapping alerts, and generates structured remediation reports.
+A modular Python vulnerability assessment telemetry parser and correlation engine that ingests scan outputs from **Nmap**, **Gobuster**, **Nikto**, and **Metasploit**, normalizes findings into a unified schema, deduplicates overlapping alerts across tools, attaches **CVSS v3.1** scores/vectors and remediation guidance, and exports **JSON**, **Markdown**, and **HTML** audit reports.
 
-## Current Progress
-- **Phase 1 (Complete):** Normalized `Finding` schema (`models.py`) and XXE-safe Nmap XML parser (`parsers/nmap_parser.py`) supporting open ports, service banners, port-level NSE scripts, and host-level NSE scripts.
-- **Phase 2 (Next):** Web enumeration parsers (Gobuster/Nikto) and cross-tool deduplication.
+## Architecture
+
+```text
+vapt-correlator/
+├── models.py                  # Unified Finding dataclass with CVSS v3.1 fields & correlation keys
+├── correlator.py              # CLI orchestrator & JSON/Markdown/HTML report generator
+├── parsers/
+│   ├── nmap_parser.py         # XXE-safe (defusedxml) Nmap XML parser (ports, banners, port & host NSE scripts)
+│   ├── web_enum_parser.py     # Gobuster directory & Nikto web misconfiguration parsers
+│   ├── msf_parser.py          # XXE-safe Metasploit db_export XML parser (services & vulns)
+│   └── risk_mapper.py         # Cross-tool context propagation, deduplication, CVSS v3.1 & remediation engine
+├── sample_inputs/             # Isolated lab telemetry (Nmap XML, Gobuster, Nikto, Metasploit XML)
+└── output/                    # Generated vapt_report.{json,md,html} (gitignored)
